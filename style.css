@@ -1,0 +1,48 @@
+      body {
+         font-family: Arial, sans-serif;
+         margin: 0;
+         background-color: #001F3F;
+         /* Azul marinho */
+         color: white;
+      }
+
+      header {
+         text-align: center;
+         background-color: #000C1A;
+         /* Azul mais escuro */
+         padding: 20px;
+      }
+
+      header img {
+         width: 150px;
+      }
+
+      main {
+         padding: 20px;
+      }
+
+      h1,
+      h2 {
+         color: #FFFFFF;
+      }
+
+      ul {
+         list-style: square;
+      }
+
+      a {
+         color: #FFD700;
+         /* Dourado */
+         text-decoration: none;
+      }
+
+      a:hover {
+         text-decoration: underline;
+      }
+
+      footer {
+         text-align: center;
+         padding: 10px;
+         background-color: #000C1A;
+         font-size: 0.9em;
+      }
